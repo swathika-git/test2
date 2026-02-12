@@ -1,0 +1,181 @@
+Here is a complete simple Tour Booking Website using only HTML (with embedded CSS for styling). You can copy this into a file named index.html and open it in your browser.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream Tours - Book Your Trip</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .tour-card {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .tour-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .tour-card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .price {
+            color: #d00000;
+            font-weight: bold;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #023e8a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #0077b6;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+<script src='https://vtvpy29o.pegace.net/prweb/PRAuth/PublicUser/PRRestService/c11nsvc/v1/pega-embed.js' ></script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Dream Tours</h1>
+    <p>Your Journey Begins Here</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Tours</a>
+    <a href="#">Booking</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h2>Popular Tour Packages</h2>
+
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/800x400/?beach" alt="Beach Tour">
+        <h3>Maldives Beach Tour</h3>
+        <p>5 Days | Luxury Stay | Water Activities</p>
+        <p class="price">₹45,000</p>
+    </div>
+
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/800x400/?mountains" alt="Mountain Tour">
+        <h3>Himalayan Adventure</h3>
+        <p>7 Days | Trekking | Camping</p>
+        <p class="price">₹30,000</p>
+    </div>
+
+    <div class="tour-card">
+        <img src="https://source.unsplash.com/800x400/?city,paris" alt="City Tour">
+        <h3>Paris City Tour</h3>
+        <p>6 Days | Sightseeing | Hotel Stay</p>
+        <p class="price">₹70,000</p>
+    </div>
+
+    <h2>Book Your Tour</h2>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Select Tour</label>
+        <select required>
+            <option value="">-- Select Tour --</option>
+            <option>Maldives Beach Tour</option>
+            <option>Himalayan Adventure</option>
+            <option>Paris City Tour</option>
+        </select>
+
+        <label>Travel Date</label>
+        <input type="date" required>
+
+        <label>Number of Travelers</label>
+        <input type="number" min="1" placeholder="Enter number of people" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Dream Tours | All Rights Reserved</p>
+</footer>
+
+<pega-embed id='theEmbed' action='createCase' caseTypeID='MyOrg-TourBook-Work-TourBooking' themeID='pzBootes' casePage='simplifiedAssignment' appAlias='tour-booking-portal' pegaServerUrl='https://vtvpy29o.pegace.net/prweb/' autoReauth='true' authService='pega' clientId='15719733843998856950' style='width:100%'>
+</pega-embed>
+
+</body>
+</html>
